@@ -1,0 +1,30 @@
+<suite name ="emoneyTestCases">
+    <listeners>
+        <listener class-name="org.example.utils.Listener"/>
+    </listeners>
+
+    <test name = "Login with empty password test">
+        <classes>
+
+            <class name = "org.example.Landing.LoginTest"/>
+
+        </classes>
+    </test>
+    <test name = "Landing page tests">
+        <classes>
+
+            <class name = "org.example.Landing.LandingTest"/>
+
+        </classes>
+    </test>
+
+    <test name = "Check documents on different languages">
+        <classes>
+
+            <class name = "org.example.Landing.LegalArchiveTest"/>
+
+        </classes>
+    </test>
+
+
+</suite>
